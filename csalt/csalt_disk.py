@@ -119,7 +119,7 @@ class csalt_disk:
 
 
     def set_disk_coords(self, dx, dy, incl, PA, dist, z_func=None,
-                        side='both', r_span=5., N_span=64):
+                        side='both', r_span=3., N_span=128):
 
         if side.lower() == 'both':
             # front surface

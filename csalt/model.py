@@ -890,6 +890,7 @@ class model:
 
         # Calculate log-prior
         priors = importlib.import_module('priors_'+self.prescription)
+        
         lnT = np.sum(priors.logprior(theta)) * fdata['Nobs']
         if lnT == -np.inf:
             return -np.inf, -np.inf
